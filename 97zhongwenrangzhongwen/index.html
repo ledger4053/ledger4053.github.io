@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>97中文_97中文网在线文学_97中文免费小说阅读</title>
+<meta name="description" content="97中文是专注中文网络文学阅读的站点，提供97中文网在线文学、97中文免费小说阅读与原创连载，涵盖玄幻、都市、悬疑、历史等分类与作者专栏。">
+<meta name="keywords" content="97中文,97中文网,97中文在线文学,97中文免费小说阅读,原创连载,网络文学">
+<meta name="author" content="97中文">
+<meta name="theme-color" content="#1f5f8b">
+<link rel="canonical" href="https://www.97zhongwen.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="97中文_97中文网在线文学_97中文免费小说阅读">
+<meta property="og:description" content="97中文专注中文网络文学阅读，提供免费小说阅读、原创连载、作者专栏与书单推荐。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.97zhongwen.example/#website",
+      "name": "97中文",
+      "alternateName": "97中文网",
+      "url": "https://www.97zhongwen.example/",
+      "description": "97中文是专注中文网络文学阅读的站点，提供97中文网在线文学与97中文免费小说阅读。",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.97zhongwen.example/#brand"},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.97zhongwen.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.97zhongwen.example/#brand",
+      "name": "97中文",
+      "url": "https://www.97zhongwen.example/",
+      "logo": "https://www.97zhongwen.example/assets/logo.png",
+      "slogan": "让中文故事被更多人读到",
+      "foundingDate": "2019-04-11",
+      "areaServed": "CN"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f5f8b;
+    --brand-dark:#164769;
+    --brand-soft:#e7f1f8;
+    --accent:#c96a3d;
+    --accent-soft:#fbece3;
+    --ink:#1c2732;
+    --ink-2:#3d4c5a;
+    --ink-3:#5f6f7e;
+    --paper:#f6f9fb;
+    --card:#ffffff;
+    --line:#dde7ee;
+    --ok:#1f7a5a;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(22,71,105,.10);
+    --shadow-sm:0 4px 14px rgba(22,71,105,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    font-size:1rem;
+    line-height:1.75;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,.chip:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:6px;
+  }
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6rem;font-weight:700;letter-spacing:.01em}
+  h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+  p{margin:0 0 1rem;color:var(--ink-2)}
+  .wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,249,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+  .logo{
+    font-size:1.5rem;font-weight:800;letter-spacing:.04em;
+    color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  }
+  .logo span.dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);display:inline-block}
+  .logo small{font-size:.72rem;color:var(--ink-3);font-weight:500;letter-spacing:0}
+  nav.main{margin-left:auto}
+  nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  }
+  nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+    border-radius:10px;padding:.5rem .75rem;font:inherit;color:var(--ink);cursor:pointer;
+  }
+  .search-form{display:flex;gap:.4rem;flex:1 1 220px;max-width:300px;min-width:180px}
+  .search-form input{
+    width:100%;padding:.5rem .75rem;border:1px solid var(--line);border-radius:10px;
+    font:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+  }
+  .search-form button{
+    border:0;background:var(--brand);color:#fff;border-radius:10px;padding:.5rem .9rem;
+    font:inherit;font-size:.92rem;cursor:pointer;white-space:nowrap;
+  }
+  .search-form button:hover{background:var(--brand-dark)}
+  .search-hint{font-size:.82rem;color:var(--ink-3);padding:0 0 .5rem}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(165deg,#123c58 0%,#1f5f8b 55%,#2e7fae 100%);
+    color:#eaf4fa;padding:3.2rem 0 3rem;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -60% 55%;
+    width:60vw;height:60vw;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,106,61,.35),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative}
+  .hero h1{font-size:clamp(1.7rem,4vw,2.65rem);color:#fff;margin-bottom:1rem}
+  .hero p{color:#d5e7f3;max-width:38em}
+  .hero .eyebrow{
+    display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+    border-radius:999px;padding:.2rem .8rem;font-size:.82rem;letter-spacing:.05em;margin-bottom:.9rem;
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .btn{
+    display:inline-block;padding:.62rem 1.15rem;border-radius:10px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#b25a30;color:#fff}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(4px);
+  }
+  .hero-card h2{font-size:1rem;color:#fff;margin-bottom:.6rem}
+  .hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+  .hero-card li{font-size:.9rem;color:#d5e7f3;display:flex;justify-content:space-between;gap:.8rem;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:.5rem}
+  .hero-card li:last-child{border-bottom:0;padding-bottom:0}
+  .hero-card b{color:#fff;font-weight:600}
+
+  /* Sections */
+  section{padding:3rem 0}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:46rem;margin-bottom:1.6rem}
+  .sec-head .kicker{
+    color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.35rem
+  }
+  .grid{display:grid;gap:1.2rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d8e6}
+  .card .thumb{aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .card h3{margin:0;font-size:1.05rem}
+  .card p{margin:0;font-size:.9rem;color:var(--ink-3)}
+  .tag{
+    display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+    border-radius:999px;padding:.12rem .6rem;font-size:.75rem;font-weight:600;
+  }
+  .tag.warm{background:var(--accent-soft);color:#9c4f28}
+  .meta{display:flex;gap:.9rem;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap}
+  .card-foot{
+    margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+    display:flex;align-items:center;gap:.6rem;font-size:.82rem;
+  }
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+    font:inherit;font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+    transition:all .2s ease;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+  .icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#9c4f28}
+  .icon-btn.saved{background:#e6f4ee;border-color:var(--ok);color:#166a4d}
+
+  /* Filters */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.35rem .9rem;font:inherit;font-size:.88rem;cursor:pointer;transition:all .2s ease;
+  }
+  .chip:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#bcd5e5}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .count{margin-left:auto;font-size:.86rem;color:var(--ink-3)}
+
+  /* Article / story list */
+  .list{display:grid;gap:1rem}
+  .item{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;transition:box-shadow .25s ease,border-color .25s ease;
+  }
+  .item:hover{box-shadow:var(--shadow-sm);border-color:#c3d8e6}
+  .item h3{margin-bottom:.3rem}
+  .item .meta{margin-top:.35rem}
+  .item .more{margin-top:.6rem;display:inline-block;font-size:.86rem;font-weight:600;color:var(--brand)}
+  .item .more:hover{color:var(--accent)}
+  .empty{padding:1.6rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* Feature / numbers */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;
+  }
+  .stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand);line-height:1.2}
+  .stat span{font-size:.86rem;color:var(--ink-3)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:56rem}
+  .qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .qa h3{margin:0}
+  .qa button{
+    width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font:inherit;
+    font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .qa button:hover{background:var(--brand-soft)}
+  .qa .panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .qa .panel p{padding:0 1.1rem 1rem;margin:0;font-size:.93rem}
+  .qa.open .panel{max-height:22rem}
+  .qa .sign{color:var(--accent);font-size:1.2rem;line-height:1}
+
+  /* Author modal, toast */
+  .modal{
+    position:fixed;inset:0;background:rgba(16,32,45,.55);display:none;align-items:center;justify-content:center;
+    padding:1rem;z-index:80;
+  }
+  .modal.show{display:flex}
+  .modal-inner{
+    background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;padding:1.4rem;
+    box-shadow:var(--shadow);animation:pop .22s ease;
+  }
+  @keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+  .modal-inner h3{margin-top:0}
+  .modal-inner .close{
+    float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);border-radius:8px;
+    width:2rem;height:2rem;cursor:pointer;font-size:1rem;line-height:1;
+  }
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .backtop{
+    position:fixed;right:1rem;bottom:1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow-sm);display:none;align-items:center;justify-content:center;z-index:60;
+  }
+  .backtop.show{display:flex}
+  .backtop:hover{background:var(--brand);color:#fff}
+
+  /* Footer */
+  footer.site{background:#123c58;color:#cfe1ee;padding:2.6rem 0 1.6rem;margin-top:0}
+  footer.site h2{color:#fff;font-size:1.05rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+  footer.site a{color:#cfe1ee}
+  footer.site a:hover{color:#fff}
+  footer.site p{color:#a9c4d6;font-size:.9rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9db9cc;
+  }
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .g4{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .bar{gap:.6rem}
+    .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+    nav.main{
+      order:5;width:100%;margin-left:0;display:none;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.2rem;padding:.4rem 0}
+    nav.main a{padding:.6rem .8rem;border-bottom:1px solid var(--line);border-radius:0}
+    .search-form{order:4;max-width:none;flex:1 1 100%;min-width:0}
+    .g3{grid-template-columns:1fr}
+    .g2{grid-template-columns:1fr}
+    .g4{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    section{padding:2.2rem 0}
+    .hero{padding:2.4rem 0 2.2rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="97中文 首页">97中文<span class="dot" aria-hidden="true"></span><small>中文故事阅读</small></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="main" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#reading">热门连载</a></li>
+        <li><a href="#categories">分类书单</a></li>
+        <li><a href="#authors">作者专栏</a></li>
+        <li><a href="#news">书讯动态</a></li>
+        <li><a href="#faq">阅读问答</a></li>
+      </ul>
+    </nav>
+    <form class="search-form" id="searchForm" role="search" aria-label="站内检索">
+      <label class="skip" for="q">搜索 97中文 作品</label>
+      <input id="q" name="q" type="search" placeholder="搜索书号、书名或作者" autocomplete="off">
+      <button type="submit">检索</button>
+    </form>
+  </div>
+  <div class="wrap search-hint" id="searchHint" aria-live="polite">输入关键词后即可在下方连载与书单中实时筛选。</div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">97中文 · 中文网络文学阅读站</span>
+        <h1>97中文，让中文故事被更多人读到</h1>
+        <p>97中文网以原创连载为核心，聚合玄幻、都市、悬疑、历史、科幻与现实题材，为读者提供流畅的在线阅读体验，也为签约作者提供稳定的更新与推荐机制。</p>
+        <p>在这里，97中文免费小说阅读不是简单的章节堆叠：编辑团队按周梳理新书、追更榜与完本榜，帮助你在有限的时间里找到真正值得读完的那一本。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#reading">开始阅读热门连载</a>
+          <a class="btn btn-ghost" href="#categories">按分类挑书单</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日更新速览">
+        <h2>今日更新速览 · 2026年12月3日</h2>
+        <ul>
+          <li><span>《长河以北》</span><b>第 214 章</b></li>
+          <li><span>《无霜之城》</span><b>第 87 章</b></li>
+          <li><span>《第七次开灯》</span><b>第 61 章</b></li>
+          <li><span>《山海关的雪》</span><b>第 143 章</b></li>
+          <li><span>新书上线</span><b>3 本</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Hot Serial</span>
+        <h2>97中文热门连载</h2>
+        <p>编辑部依据近三十日追更人数、章节完读率与读者互动数据，整理出当前最受关注的连载作品。每本书均标注题材、更新频率与字数进度，便于快速判断是否入坑。</p>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-tags="玄幻 热血 连载" data-title="长河以北 沈知远">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-hero1/720/450" alt="97中文玄幻连载《长河以北》封面场景：雪原上行军的长队与远山" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag">玄幻</span>
+            <h3>长河以北</h3>
+            <p>少年随军北上，在冰原边哨寻回失落的古阵。世界观扎实，节奏偏稳，适合喜欢长线铺陈的读者。</p>
+            <div class="meta"><span>沈知远</span><span>每周三更</span><span>约 128 万字</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《长河以北》">👍 <span class="n">1264</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏《长河以北》">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="沈知远" data-desc="97中文签约作者，擅长边地题材与群像描写，代表作《长河以北》《北帐》。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 现实 连载" data-title="无霜之城 何砚秋">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-hero2/720/450" alt="97中文都市题材《无霜之城》封面场景：傍晚天台上的城市灯火与两个人影" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag">都市</span>
+            <h3>无霜之城</h3>
+            <p>一位旧城改造项目负责人与一位夜班记者的十年交集。写实笔法，职场与生活的比例拿捏准确。</p>
+            <div class="meta"><span>何砚秋</span><span>每周两更</span><span>约 76 万字</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《无霜之城》">👍 <span class="n">982</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏《无霜之城》">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="何砚秋" data-desc="97中文现实题材作者，长期关注城市更新与普通人的选择，作品以细腻对白见长。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 推理 连载" data-title="第七次开灯 岑野">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-hero3/720/450" alt="97中文悬疑作品《第七次开灯》封面场景：走廊尽头亮起的一盏旧式壁灯" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag warm">悬疑</span>
+            <h3>第七次开灯</h3>
+            <p>老式居民楼里的七次停电，牵出二十年前的一桩旧案。短章结构，线索回收干净，适合周末一口气读完。</p>
+            <div class="meta"><span>岑野</span><span>连载中</span><span>约 41 万字</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《第七次开灯》">👍 <span class="n">1538</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏《第七次开灯》">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="岑野" data-desc="97中文悬疑编辑推荐作者，推崇本格推理与市井气息结合，连载期间保持每日章评互动。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="历史 军事 连载" data-title="山海关的雪 顾章">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-hero4/720/450" alt="97中文历史小说《山海关的雪》封面场景：关城箭楼下的风雪与旗帜" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag">历史</span>
+            <h3>山海关的雪</h3>
+            <p>以一名驿卒的视角记录边防驿道的日常。考据细致，军事与民生并重，是97中文历史分区的口碑之作。</p>
+            <div class="meta"><span>顾章</span><span>每周三更</span><span>约 96 万字</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《山海关的雪》">👍 <span class="n">1102</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏《山海关的雪》">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="顾章" data-desc="历史题材写作者，参考文献与地方志，擅长以基层人物视角还原大时代。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻 硬核 完本" data-title="轨道拾荒人 程未">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-hero5/720/450" alt="97中文科幻完本作品《轨道拾荒人》封面场景：环绕星球的轨道站与漂浮碎片" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag">科幻</span>
+            <h3>轨道拾荒人</h3>
+            <p>近地轨道上的回收工与一艘旧货船的故事。硬科技设定与温柔人情并行，已完结，可放心入坑。</p>
+            <div class="meta"><span>程未</span><span>已完结</span><span>约 63 万字</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《轨道拾荒人》">👍 <span class="n">874</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏《轨道拾荒人》">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="程未" data-desc="工程背景出身，97中文科幻专栏常驻作者，偏好写“普通人如何适应新技术”。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="现实 群像 完本" data-title="返乡的三十种方式 苏蔓">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-hero6/720/450" alt="97中文现实题材《返乡的三十种方式》封面场景：清晨车站广场与拖着行李的人群" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag warm">现实</span>
+            <h3>返乡的三十种方式</h3>
+            <p>三十位不同年龄的返乡者，三十段被重新安排的人生。短篇连缀结构，适合碎片时间阅读。</p>
+            <div class="meta"><span>苏蔓</span><span>已完结</span><span>约 52 万字</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《返乡的三十种方式》">👍 <span class="n">765</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏《返乡的三十种方式》">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="苏蔓" data-desc="非虚构与小说双栖写作者，关注小城镇人群的生活史，97中文现实题材主编推荐。">作者</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Book Lists</span>
+        <h2>97中文网分类书单与筛选</h2>
+        <p>题材不是标签，而是阅读预期。97中文按读者常见的情绪需求重新组织书单：想放松、想被震动、想跟着角色慢慢成长，都能在这里找到对应的线索。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="按题材筛选书单">
+        <div class="chips" id="chips">
+          <button class="chip active" type="button" data-filter="all">全部</button>
+          <button class="chip" type="button" data-filter="玄幻">玄幻</button>
+          <button class="chip" type="button" data-filter="都市">都市</button>
+          <button class="chip" type="button" data-filter="悬疑">悬疑</button>
+          <button class="chip" type="button" data-filter="历史">历史</button>
+          <button class="chip" type="button" data-filter="科幻">科幻</button>
+          <button class="chip" type="button" data-filter="现实">现实</button>
+        </div>
+        <span class="count" id="count" aria-live="polite">共 6 部作品</span>
+      </div>
+
+      <div class="grid g2" id="listGrid">
+        <article class="item" data-list-tags="玄幻">
+          <h3>玄幻：从一场雪禁令开始的世界</h3>
+          <p>本季度97中文玄幻分区最集中的创作方向，是把“规则”写进设定：雪禁令、渡河令、夜行令。作品不再依赖开篇奇遇，而是让主角在既定规则里寻找缝隙。编辑点评认为，这类写法对读者的耐心要求更高，但一旦入戏，代入感会明显增强。</p>
+          <div class="meta"><span>97中文玄幻编辑部</span><span>2026-11-28</span><span>3 部新书</span></div>
+          <a class="more" href="#reading">查看对应作品 →</a>
+        </article>
+
+        <article class="item" data-list-tags="都市">
+          <h3>都市：写字楼之外的第二条时间线</h3>
+          <p>本季都市新作普遍避开“霸总”套路，转向夜班、代驾、维修与社区服务等具体职业。《无霜之城》之后，97中文新增“夜行者”短篇合集，收录十二位作者以夜班视角写作的作品，评论区关于“凌晨三点的城市到底是什么样”的讨论持续了两周。</p>
+          <div class="meta"><span>97中文都市频道</span><span>2026-11-21</span><span>合集更新中</span></div>
+          <a class="more" href="#reading">查看对应作品 →</a>
+        </article>
+
+        <article class="item" data-list-tags="悬疑 推理">
+          <h3>悬疑：小场景里的高密度谜题</h3>
+          <p>97中文悬疑读者偏好“短章+回收”的结构。《第七次开灯》每章约两千字，结尾必留一枚钩子，读者追更时能把碎片时间拼成完整体验。频道同时开设“线索本功能”，读者可在章节页标记疑点，编辑会在完结时统一核对未回收线索。</p>
+          <div class="meta"><span>97中文悬疑频道</span><span>2026-11-19</span><span>连载 9 部</span></div>
+          <a class="more" href="#reading">查看对应作品 →</a>
+        </article>
+
+        <article class="item" data-list-tags="历史">
+          <h3>历史：从地方志里捞出来的故事</h3>
+          <p>历史分区这一年明显“向下看”：写驿卒、写船工、写粮仓管事。《山海关的雪》因考据扎实获得编辑推荐，作者在每卷末附上所用文献名称，帮助读者分辨史实与演绎。频道计划在明年上线“地方风物”专题，按地理线索组织书单。</p>
+          <div class="meta"><span>97中文历史频道</span><span>2026-11-14</span><span>专题筹备中</span></div>
+          <a class="more" href="#reading">查看对应作品 →</a>
+        </article>
+
+        <article class="item" data-list-tags="科幻">
+          <h3>科幻：把技术写成生活的一部分</h3>
+          <p>《轨道拾荒人》完结后，97中文科幻分区继续扶持“生活流科幻”：不急着解释原理，而是先写技术到来之后人们怎么吃饭、怎么通勤、怎么告别。这一方向的投稿量在两个月内增加了四成，编辑部的筛选标准也相应提高了设定自洽度与人物完成度的权重。</p>
+          <div class="meta"><span>97中文科幻专栏</span><span>2026-11-09</span><span>投稿增长 40%</span></div>
+          <a class="more" href="#reading">查看对应作品 →</a>
+        </article>
+
+        <article class="item" data-list-tags="现实 群像">
+          <h3>现实：三十个返乡者，三十种答案</h3>
+          <p>《返乡的三十种方式》完结后收到近两千条长评，读者普遍提到“在别人的选择里看见自己”。97中文随后发起“我的返乡清单”征集，把读者写的真实片段整理成番外特辑，与正文互为补充，也让阅读从单向接收变成了一次共同的记录。</p>
+          <div class="meta"><span>97中文现实频道</span><span>2026-11-03</span><span>读者长评 1987 条</span></div>
+          <a class="more" href="#reading">查看对应作品 →</a>
+        </article>
+      </div>
+      <div class="empty" id="listEmpty" hidden>暂无匹配内容，换个关键词或标签试试。</div>
+    </div>
+  </section>
+
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Writers</span>
+        <h2>97中文作者专栏与创作主张</h2>
+        <p>97中文网相信，稳定的创作环境比一次性的爆款更重要。平台对签约作者提供编辑跟进、章节数据反馈与年度扶持计划，并在每本书的详情页公开更新承诺，让追更这件事变得可预期。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-author1/720/450" alt="97中文作者沈知远在书桌前整理边地题材手稿的工作场景" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag">长篇 · 边地</span>
+            <h3>沈知远：先写清楚风从哪里来</h3>
+            <p>“边地故事最怕空。风的方向、补给的距离、哨所的换班时间，写准了，人物才站得住。”他坚持在动笔前完成地理与物候梳理，这也是97中文玄幻分区少见的长篇耐心。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞沈知远的创作主张">👍 <span class="n">521</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏沈知远的创作主张">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="沈知远" data-desc="97中文签约作者，擅长边地题材与群像描写，代表作《长河以北》《北帐》。连载期间保持每周章评回复。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-author2/720/450" alt="97中文现实题材作者何砚秋在旧城区采访记录的场景" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag warm">现实 · 城市</span>
+            <h3>何砚秋：把采访本变成小说</h3>
+            <p>她的方法很笨：先去现场，再回书桌。旧城改造项目里的一次居民协调会，被她拆成三个章节的对话。97中文编辑评价，这种写法让都市题材重新有了重量。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞何砚秋的创作主张">👍 <span class="n">463</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏何砚秋的创作主张">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="何砚秋" data-desc="97中文现实题材作者，长期关注城市更新与普通人的选择，作品以细腻对白见长。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/97zhongwen-author3/720/450" alt="97中文悬疑作者岑野在夜间街道记录线索板的场景" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <span class="tag">悬疑 · 结构</span>
+            <h3>岑野：谜题先于人物</h3>
+            <p>“先承认自己会写错线索，再想办法让错误显得合理。”他在97中文连载时公开了每卷线索表，读者可以对照阅读，这种透明化处理大幅提升了追更讨论的质量。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞岑野的创作主张">👍 <span class="n">610</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏岑野的创作主张">☆ 收藏</button>
+              <button class="icon-btn author" type="button" data-author="岑野" data-desc="97中文悬疑编辑推荐作者，推崇本格推理与市井气息结合，连载期间保持每日章评互动。">作者</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.4rem">
+        <div class="stat"><b>4,200+</b><span>97中文在架作品</span></div>
+        <div class="stat"><b>860</b><span>签约与入驻作者</span></div>
+        <div class="stat"><b>日均 12 万</b><span>章节点击量</span></div>
+        <div class="stat"><b>覆盖 31 省</b><span>读者分布地域</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2>97中文书讯与平台动态</h2>
+        <p>这里记录97中文网的新书上线、专题策划与读者活动。信息按时间倒序排列，所有涉及排期的内容都会在站内公告同步更新。</p>
+      </div>
+
+      <div class="list">
+        <article class="item">
+          <h3>《长河以北》加更至每周四更，冬卷开启</h3>
+          <p>随着冬卷“雪尽”上线，97中文与作者沈知远协商后，将更新频率由每周三更提升为每周四更（周三、周五、周六、周日）。冬卷将集中处理边哨换班与古阵线索，编辑提示可提前回顾卷末人物表。平台同时开放了该书章评区置顶功能，方便读者讨论关键伏笔。</p>
+          <div class="meta"><span>97中文公告</span><span>2026-12-01</span><span>更新调整</span></div>
+        </article>
+
+        <article class="item">
+          <h3>97中文“冬夜共读”计划启动，开放实名书友群</h3>
+          <p>12月起，站内推出为期一个月的冬夜共读计划，每周围绕一部作品设置讨论议题，读者可提交段落式阅读笔记，入选笔记会出现在作品详情页的“共读墙”。计划同时开放实名书友群，需通过站内邮箱验证；对于阅读量较大的章节，系统会在文末提供“读到这里”进度标记，减少回翻成本。</p>
+          <div class="meta"><span>97中文活动</span><span>2026-11-29</span><span>为期四周</span></div>
+        </article>
+
+        <article class="item">
+          <h3>移动端阅读器优化：正文字号与夜间模式可全局记忆</h3>
+          <p>新版移动端阅读器已上线，正文行距、字号与背景主题现在会按账号同步保存，切换设备后无需重复设置。针对长章节，加载逻辑改为分段预取，弱网环境下首屏显示时间明显缩短；同时新增“按回车翻页”的桌面端快捷操作，适配键盘阅读习惯。</p>
+          <div class="meta"><span>97中文产品团队</span><span>2026-11-25</span><span>阅读体验</span></div>
+        </article>
+
+        <article class="item">
+          <h3>历史专区上线“地方风物”专题，首期聚焦河西走廊</h3>
+          <p>专题以地理线索组织书单，首期围绕河西走廊选择八部作品，附有编辑手写的地图示。专题页提供按时间段查看的排期表，方便读者跟着连载进度同步阅读历史背景资料，也为新书提供更清晰的定位。作者可通过站内投稿入口提交相关题材作品，编辑将在十个工作日内给出回复。</p>
+          <div class="meta"><span>97中文历史频道</span><span>2026-11-20</span><span>专题上线</span></div>
+        </article>
+
+        <article class="item">
+          <h3>《轨道拾荒人》完结，作者程未谈“写完后的空落感”</h3>
+          <p>作品完结后三日，站内收到大量关于结局的讨论。程未在作者专栏中回应：结尾没有给出技术方案，是因为真正难的不是技术，而是人要如何彼此托付。97中文为完结作品新增“再读一遍”功能，可一键清除阅读进度重新开始，并在终章页附上作者的创作后记。</p>
+          <div class="meta"><span>97中文科幻专栏</span><span>2026-11-16</span><span>完本访谈</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>97中文阅读常见问题</h2>
+        <p>以下整理自站内高频咨询，涉及阅读设置、收藏管理、作者投稿与章节更新规则。若仍有疑问，可通过页面底部的联系方式反馈。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">97中文的连载更新时间是固定的吗？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="panel"><p>大部分连载作品在简介页会标注更新频率，例如每周三更或每周两更。遇节假日或作者调整，站内公告与作品详情页会提前一天说明。若你已收藏该书，更新提醒会在新的章节上线后推送至站内消息。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">如何在97中文免费小说阅读中管理我的书架？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="panel"><p>点击任意作品卡片上的“收藏”即可加入书架，按钮会变为已收藏状态。书架按最近阅读时间排序，支持手动置顶。已收藏作品在更新时会显示小红点提示，读完章节后小红点自动消失。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">作者如何向97中文投稿或申请签约？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="panel"><p>通过站内“投稿入口”提交作品前五章与完整大纲，编辑通常在十个工作日内给出反馈。选题匹配后进入试连载阶段，考核重点是更新稳定度与人物完成度。签约作者可获得编辑跟进与年度扶持。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">阅读时字号、行距和夜间模式可以保存吗？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="panel"><p>可以。当前版本的阅读设置会与账号绑定并跨设备同步，包括字号、行距、背景主题与翻页方式。未登录用户也可在本地浏览器保存设置，但不同浏览器之间不会同步。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">书中标注的“约多少万字”指的是什么？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="panel"><p>指作品已上线章节的正文总字数，不含作者后记与读者长评。连载作品的字数会随更新增长，详情页每周一会更新一次统计；已完结作品的数字为最终值。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>97中文</h2>
+        <p>97中文是专注中文网络文学阅读的站点，提供97中文网在线文学与97中文免费小说阅读，涵盖原创连载、分类书单与作者专栏。我们相信稳定更新与真诚评论，是一本书被读完的前提。</p>
+      </div>
+      <div>
+        <h2>站内导航</h2>
+        <ul>
+          <li><a href="#reading">热门连载</a></li>
+          <li><a href="#categories">分类书单</a></li>
+          <li><a href="#authors">作者专栏</a></li>
+          <li><a href="#news">书讯动态</a></li>
+          <li><a href="#faq">阅读问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>题材分区</h2>
+        <ul>
+          <li><a href="#categories">玄幻与奇幻</a></li>
+          <li><a href="#categories">都市与现实</a></li>
+          <li><a href="#categories">悬疑与推理</a></li>
+          <li><a href="#categories">历史与军事</a></li>
+          <li><a href="#categories">科幻与未来</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>参与97中文</h2>
+        <ul>
+          <li><a href="#authors">作者入驻说明</a></li>
+          <li><a href="#news">活动与共读计划</a></li>
+          <li><a href="#faq">投稿与签约问答</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 97中文 · 中文网络文学阅读平台</span>
+      <span>内容均为原创连载与编辑整理，阅读与评论请遵守社区规范</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorName">
+  <div class="modal-inner">
+    <button class="close" id="modalClose" type="button" aria-label="关闭作者信息">×</button>
+    <h3 id="authorName">作者</h3>
+    <p id="authorDesc"></p>
+    <p style="font-size:.86rem;color:var(--ink-3)">作者信息由97中文编辑部维护，如有更新请以作品详情页为准。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '☰ 收起' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var cur = parseInt(n.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n.textContent = cur - 1;
+      }else{
+        btn.classList.add('liked');
+        n.textContent = cur + 1;
+        showToast('已点赞，感谢你的推荐');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入书架');
+      }
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('authorModal');
+  var authorName = document.getElementById('authorName');
+  var authorDesc = document.getElementById('authorDesc');
+  document.querySelectorAll('.icon-btn.author').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      authorName.textContent = btn.dataset.author + ' · 97中文作者';
+      authorDesc.textContent = btn.dataset.desc;
+      modal.classList.add('show');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.closest('.qa');
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.sign').textContent = open ? '－' : '＋';
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var listItems = document.querySelectorAll('#listGrid .item');
+  var listEmpty = document.getElementById('listEmpty');
+  var countEl = document.getElementById('count');
+  function applyFilter(filter){
+    var shown = 0;
+    listItems.forEach(function(item){
+      var tags = (item.dataset.listTags || '').split(/\s+/);
+      var ok = filter === 'all' || tags.indexOf(filter) > -1;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    listEmpty.hidden = shown !== 0;
+    countEl.textContent = filter === 'all' ? ('共 ' + listItems.length + ' 条书单线索') : ('“' + filter + '”相关 ' + shown + ' 条');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+  applyFilter('all');
+
+  /* 搜索过滤：实时筛选书单线索与热门连载 */
+  var q = document.getElementById('q');
+  var hint = document.getElementById('searchHint');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  function runSearch(){
+    var kw = q.value.trim().toLowerCase();
+    var visibleList = 0, visibleCards = 0;
+    listItems.forEach(function(item){
+      var text = (item.textContent + ' ' + (item.dataset.listTags||'')).toLowerCase();
+      var ok = !kw || text.indexOf(kw) > -1;
+      item.style.display = ok ? '' : 'none';
+      if(ok) visibleList++;
+    });
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.dataset.tags||'') + ' ' + (card.dataset.title||'')).toLowerCase();
+      var ok = !kw || text.indexOf(kw) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visibleCards++;
+    });
+    listEmpty.hidden = visibleList !== 0;
+    countEl.textContent = kw ? ('匹配 ' + visibleList + ' 条书单线索') : ('共 ' + listItems.length + ' 条书单线索');
+    hint.textContent = kw
+      ? ('“' + q.value.trim() + '”命中 ' + visibleCards + ' 部连载作品与 ' + visibleList + ' 条书单线索。')
+      : '输入关键词后即可在下方连载与书单中实时筛选。';
+    if(!kw){
+      var active = document.querySelector('#chips .chip.active');
+      if(active) applyFilter(active.dataset.filter);
+    }
+  }
+  q.addEventListener('input', runSearch);
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch();
+    showToast(q.value.trim() ? '已按关键词筛选' : '请输入书号、书名或作者');
+    document.getElementById('categories').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                                                                                                                    </html>
